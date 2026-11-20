@@ -1,0 +1,9 @@
+[
+    {
+        "identifier": "forest",
+        "score": "humidity+4",
+        "preconditions": [
+            "temperature>humidity"
+        ]
+    }
+]
